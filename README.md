@@ -3,7 +3,7 @@
 A multi-page website presenting the stadiums of the FIFA World Cup Qatar 2022,
 built with HTML, CSS and JavaScript.
 
-**Live demo:** https://mohammad-rihan-collab.github.io/qatar-world-cup-website/
+**Live demo:** https://mohammad-a-rihan.github.io/qatar-world-cup-website/
 
 ## Pages
 - Home
