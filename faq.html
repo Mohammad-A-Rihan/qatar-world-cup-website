@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Qatar World Cup 2022</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9; 
+            margin: 0;
+            padding: 0;
+        }
+
+       
+        header {
+            background-color: #4e84c4;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            background-color: #5b9bd5; 
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+        }
+
+        header li {
+            margin: 0 10px;
+        }
+
+        header li a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+            background-color: #5b9bd5;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        header li a:hover {
+            background-color: #4e84c4; 
+            color: white;
+        }
+
+       
+        .content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .faq-container {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 60%;
+            margin: 0 auto;
+        }
+
+        .faq-container h2 {
+            color: #4e84c4;
+        }
+
+        .faq-item {
+            background-color: #f0f4f7;
+            border: 1px solid #d0d7df;
+            margin: 10px 0;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background-color: #e0e7ff;
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+            margin-top: 5px;
+        }
+
+        footer {
+            background-color: #5b9bd5; 
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+    </style>
+</head>
+<body>
+
+   
+    <header>
+        <h1>FAQ - Qatar World Cup 2022</h1>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </header>
+
+    <div class="content">
+        <div class="faq-container">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item" onclick="toggleAnswer(0)">
+                <strong>What is the World Cup 2022 schedule?</strong>
+                <div class="faq-answer" id="answer0">
+                    The World Cup 2022 will take place from November 21 to December 18, 2022.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleAnswer(1)">
+                <strong>Where are the World Cup matches being held?</strong>
+                <div class="faq-answer" id="answer1">
+                    The matches will be held in Qatar at various state-of-the-art stadiums across the country.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleAnswer(2)">
+                <strong>How can I buy tickets for the World Cup?</strong>
+                <div class="faq-answer" id="answer2">
+                    Tickets can be purchased through the official FIFA website or authorized sellers.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleAnswer(3)">
+                <strong>What are the COVID-19 protocols for attending the World Cup?</strong>
+                <div class="faq-answer" id="answer3">
+                    Specific protocols regarding vaccinations, testing, and travel restrictions will be provided by FIFA closer to the event.
+                </div>
+            </div>
+
+            <div class="faq-item" onclick="toggleAnswer(4)">
+                <strong>Can I attend the World Cup with my family?</strong>
+                <div class="faq-answer" id="answer4">
+                    Yes, the World Cup is a family-friendly event, with various activities for all ages.
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 My Website</p>
+    </footer>
+
+    <script>
+        function toggleAnswer(index) {
+            const answer = document.getElementById(`answer${index}`);
+            if (answer.style.display === "block") {
+                answer.style.display = "none";
+            } else {
+                answer.style.display = "block";
+            }
+        }
+    </script>
+
+</body>
+</html>

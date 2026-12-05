@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services - Qatar World Cup 2022</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+       
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            background-color: #333; 
+            overflow: hidden;
+            display: flex;
+            justify-content: center; 
+        }
+
+        header li {
+            margin: 0 10px; 
+        }
+
+        header li a {
+            display: block;
+            padding: 10px 20px;
+            text-decoration: none;
+            color: white;
+            background-color: #333; 
+            border-radius: 5px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        header li a:hover {
+            background-color: #4CAF50; 
+            color: white;
+        }
+
+        
+        .content {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .service-item {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .service-item:hover {
+            transform: scale(1.05);
+        }
+
+        .service-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .service-item h3 {
+            font-size: 20px;
+            color: #4CAF50;
+        }
+
+        .service-item p {
+            font-size: 14px;
+            color: #555;
+        }
+
+       
+        .filter-buttons {
+            margin: 20px 0;
+        }
+
+        .filter-buttons button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .filter-buttons button:hover {
+            background-color: #ddd;
+            color: black;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    
+    <header>
+        <h1>Services - Qatar World Cup 2022</h1>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </header>
+
+   
+    <div class="content">
+        <h2>Our Services for the World Cup</h2>
+        <div class="filter-buttons">
+            <button onclick="filterServices('all')">All</button>
+            <button onclick="filterServices('stadium')">Stadium Tours</button>
+            <button onclick="filterServices('hospitality')">Hospitality</button>
+            <button onclick="filterServices('culture')">Cultural Events</button>
+        </div>
+        <div class="services" id="services">
+            <div class="service-item" data-category="stadium">
+                <img src="photos4.jpg" alt="Stadium">
+                <h3>Stadium Tours</h3>
+                <p>Experience the iconic stadiums built for the World Cup with guided tours.</p>
+            </div>
+            <div class="service-item" data-category="hospitality">
+                
+                <img src="photos5.webp" alt="Hospitality">
+
+                <h3>Hospitality Packages</h3>
+                <p>Enjoy VIP services, including premium seating and exclusive lounges.</p>
+            </div>
+            <div class="service-item" data-category="culture">
+                <img src="photos6.webp" alt="Culture">
+                <h3>Cultural Events</h3>
+                <p>Discover Qatar's rich culture through music, dance, and art festivals.</p>
+            </div>
+            <div class="service-item" data-category="stadium">
+                <img src="photos7.jpg" alt="Stadium">
+                <h3>VIP Stadium Access</h3>
+                <p>Gain access to the best seats and private viewing areas in the stadiums.</p>
+            </div>
+            <div class="service-item" data-category="hospitality">
+                <img src="photos8.webp" alt="Hotels">
+                <h3>Accommodation Services</h3>
+                <p>Book your stay with top-tier hotels and accommodations in Qatar.</p>
+            </div>
+        </div>
+    </div>
+
+   
+    <footer>
+        <p>&copy; 2025 My Website</p>
+    </footer>
+
+   
+    <script>
+        function filterServices(category) {
+            const items = document.querySelectorAll('.service-item');
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

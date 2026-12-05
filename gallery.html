@@ -1,0 +1,156 @@
+<html>
+<head>
+    <title>World Cup 2022 Gallery</title>
+    <style>
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f8;
+        }
+
+        header {
+            background: linear-gradient(90deg, #007BFF, #00C853);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            background-color: #333;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 14px 20px;
+            display: block;
+            transition: background-color 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #007BFF;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .gallery-item h3 {
+            margin: 15px 0 5px;
+            color: #007BFF;
+            font-size: 1.2em;
+        }
+
+        .gallery-item p {
+            color: #555;
+            font-size: 0.95em;
+            padding: 0 15px 15px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>World Cup 2022: Stadiums Gallery</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    <div class="gallery">
+        <div class="gallery-item">
+            <img src="al-albayt.jpg" alt="Al Bayt Stadium">
+            <h3>Al Bayt Stadium</h3>
+            <p>Location: Al Khor | Capacity: 60,000 | Inspired by Bedouin tents.</p>
+        </div>
+        <div class="gallery-item">
+            <img src="luseel.jpg" alt="Lusail Stadium">
+            <h3>Lusail Stadium</h3>
+            <p>Location: Lusail | Capacity: 80,000 | Venue for the final match.</p>
+        </div>
+        <div class="gallery-item">
+            <img src="974.jpg" alt="Stadium 974">
+            <h3>Stadium 974</h3>
+            <p>Location: Doha | Capacity: 40,000 | Made from shipping containers.</p>
+        </div>
+        <div class="gallery-item">
+            <img src="al_janoub.jpeg" alt="Al Janoub Stadium">
+            <h3>Al Janoub Stadium</h3>
+            <p>Location: Al Wakrah | Capacity: 40,000 | Inspired by traditional dhow boats.</p>
+        </div>
+        <div class="gallery-item">
+            <img src="ahmad.ali.jpeg" alt="Ahmad Bin Ali Stadium">
+            <h3>Ahmad Bin Ali Stadium</h3>
+            <p>Location: Al Rayyan | Capacity: 40,000 | Reflects Qatari traditions.</p>
+        </div>
+        <div class="gallery-item">
+            <img src="al_thumama.webp" alt="Al Thumama Stadium">
+            <h3>Al Thumama Stadium</h3>
+            <p>Location: Doha | Capacity: 40,000 | Design resembles the 'gahfiya'.</p>
+        </div>
+        <div class="gallery-item">
+            <img src="khalifa.jpg" alt="Khalifa International Stadium">
+            <h3>Khalifa International Stadium</h3>
+            <p>Location: Doha | Capacity: 45,000 | Historic venue of Qatar.</p>
+        </div>
+        <div class="gallery-item">
+            <img src="education.jpg" alt="Education City Stadium">
+            <h3>Education City Stadium</h3>
+            <p>Location: Doha | Capacity: 40,000 | Known as the 'Diamond in the Desert'.</p>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; 2025 World Cup Qatar Gallery</p>
+    </footer>
+</body>
+</html>
